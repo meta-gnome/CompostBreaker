@@ -1,0 +1,5 @@
+{
+  "name": "Compost Breaker",
+  "description": "A compost-themed brick breaker game where you control a squeaky worm paddle to bounce a seed ball and break down food scraps, leaves, and microbe blocks.",
+  "requestFramePermissions": []
+}
